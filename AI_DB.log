@@ -1,0 +1,12 @@
+2025-05-08 15:04:01,736 - INFO - Database log program started.
+2025-05-08 15:19:07,563 - INFO - Database log program started.
+2025-05-08 15:19:07,570 - ERROR - Error in creating SQLite records from dataframe: no such table: Work
+2025-05-08 15:26:40,857 - INFO - Database log program started.
+2025-05-08 15:26:40,859 - ERROR - Error in inserting data into table: table Work has no column named follow_up
+2025-05-08 15:28:07,525 - INFO - Database log program started.
+2025-05-08 15:28:07,527 - ERROR - Error in inserting data into table: table Work has no column named follow_up
+2025-05-08 15:29:39,701 - INFO - Database log program started.
+2025-05-08 15:30:37,200 - INFO - Database log program started.
+2025-05-08 15:35:38,651 - INFO - Database log program started.
+2025-05-08 15:37:53,369 - INFO - Database log program started.
+2025-05-08 15:38:50,102 - INFO - Database log program started.
